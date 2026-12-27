@@ -72,6 +72,8 @@ flowchart LR
 
 <div align="center">
 
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
+
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=widadur26&theme=tokyonight" width="98%" alt="Profile summary" />
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=widadur26&theme=tokyonight" width="32%" alt="Repos per language" />
