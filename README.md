@@ -1,36 +1,77 @@
-<!-- HEADER BANNER -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:0284c7&height=200&section=header&text=Widadur%20Rohman&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Information%20Systems%20Student%20%7C%20UI%2FUX%20Designer%20%7C%20Frontend%20Developer&descAlignY=60&descSize=16&descColor=cbd5e1" alt="Header" />
-</div>
 
-<!-- ANIMATED TYPING SUBTITLE -->
-<div align="center">
-  <a href="https://github.com/widadur26">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Turning+Ideas+into+Clean+Digital+Interfaces;UI%2FUX+Design+%26+Frontend+Web+Development;Information+Systems+Student+at+UNUGHA;Open+for+Collaboration+%26+Web+Projects" alt="Typing SVG" />
-  </a>
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C2FF&height=240&section=header&text=Widadur%20Rohman&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Design%20it.%20Build%20it.%20Make%20it%20make%20sense.&descAlignY=58&descSize=20&animation=twinkling" width="100%" alt="Widadur Rohman" />
+
+<a href="https://github.com/widadur26">
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00C2FF&center=true&vCenter=true&width=600&lines=Information+Systems+Student;UI%2FUX+Designer+in+the+making;Web+Developer+in+progress" alt="Information Systems student, UI/UX designer, web developer" />
+</a>
 
 <br/>
 
-<!-- STATUS BADGES -->
-<div align="center">
-  <img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-1e1b4b?style=for-the-badge&labelColor=0f172a&color=6366f1" />
-  <img src="https://img.shields.io/badge/FOCUS-UI%2FUX%20%26%20WEB%20DEV-0c4a6e?style=for-the-badge&labelColor=0f172a&color=0ea5e9" />
-  <img src="https://img.shields.io/badge/MAJOR-SISTEM%20INFORMASI-1e293b?style=for-the-badge&labelColor=0f172a&color=38bdf8" />
+<a href="https://www.linkedin.com/in/widadurrohman"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:widadur26@gmail.com"><img src="https://img.shields.io/badge/Email-6C63FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.instagram.com/widdcaly_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://www.tiktok.com/@widdcally"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+<a href="https://www.facebook.com/widadur.rohman"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+
 </div>
 
-<br/>
+## About me
 
-<!-- ABOUT ME (TERMINAL STYLE) -->
-### About Me
+```js
+const widadur = {
+  major: "Information Systems (Sistem Informasi)",
+  learning: {
+    uiux: ["user research", "wireframing", "prototyping"],
+    web: ["responsive layouts", "front-end interfaces", "clean code"],
+  },
+  likes: ["clean layouts", "thoughtful interactions", "interfaces that make sense"],
+  openTo: "design and web collaborations",
+};
+```
 
-```yaml
-name: Widadur Rohman
-role: Frontend Developer & UI/UX Designer
-education: Information Systems Student, UNUGHA Cilacap
-focus:
-  - User research, wireframing, prototyping, and design systems
-  - Responsive frontend architecture and full-stack web development
-  - Clean typography, high-contrast interfaces, and practical UX
-currently_exploring: Laravel, React, TypeScript, and modern web security
-availability: Open for collaborations, freelance, and web projects
+I enjoy turning ideas into usable, good-looking digital products.
+
+## Toolbox
+
+<div align="center">
+
+**Design**<br/>
+<img src="https://skillicons.dev/icons?i=figma,xd,ai,ps&theme=dark" alt="Figma, XD, Illustrator, Photoshop" />
+
+**Development**<br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nodejs,git,github&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Tailwind, Node.js, Git, GitHub" />
+
+</div>
+
+## Projects
+
+<div align="center">
+
+<a href="https://github.com/widadur26/kopi-luka-kesugihan"><img src="https://img.shields.io/badge/kopi--luka--kesugihan-TypeScript-3178C6?style=for-the-badge&labelColor=1a1a2e&logo=typescript&logoColor=white" alt="kopi-luka-kesugihan" /></a>
+<a href="https://github.com/widadur26/-portofolio-widadur"><img src="https://img.shields.io/badge/portofolio--widadur-JavaScript-F7DF1E?style=for-the-badge&labelColor=1a1a2e&logo=javascript" alt="portofolio-widadur" /></a>
+<a href="https://github.com/widadur26/belajar-git"><img src="https://img.shields.io/badge/belajar--git-Git-F05032?style=for-the-badge&labelColor=1a1a2e&logo=git" alt="belajar-git" /></a>
+
+</div>
+
+## GitHub activity
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=widadur26&theme=tokyonight" width="98%" alt="Profile summary" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=widadur26&theme=tokyonight" width="32%" alt="Repos per language" />
+<img src="https://streak-stats.demolab.com/?user=widadur26&theme=tokyonight&hide_border=true" width="58%" alt="Contribution streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=widadur26&theme=tokyo-night&hide_border=true&area=true" width="98%" alt="Contribution graph" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/widadur26/widadur26/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/widadur26/widadur26/output/snake.svg" width="98%" alt="Snake eating my contributions" />
+</picture>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:6C63FF&height=120&section=footer" width="100%" alt="" />
+
+<sub>This profile is always a work in progress, just like me.</sub>
+
+</div>
