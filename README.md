@@ -1,117 +1,130 @@
+<!-- HEADER BANNER -->
 <div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0284c7&height=210&section=header&text=Widadur%20Rohman&fontSize=46&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=Information%20Systems%20Student%20%7C%20UI%2FUX%20Designer%20%7C%20Frontend%20Developer&descAlignY=58&descSize=16&descColor=94a3b8" alt="Header Banner"/>
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C2FF&height=220&section=header&text=Widadur%20Rohman&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Information%20Systems%20Student%20%7C%20UI%2FUX%20Designer%20%7C%20Web%20Developer&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
-
-<a href="https://github.com/widadurrohman">
-  <img src="https://readme-typing-svg.demolab.com/?font=Poppins&weight=600&size=26&duration=3000&pause=800&color=6C63FF&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Widadur;Information+Systems+Student;UI%2FUX+Designer+in+the+making;Web+Developer+in+progress;Welcome+to+my+profile" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/Status-Learning%20%26%20Building-6C63FF?style=for-the-badge&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/Field-UI%2FUX%20%26%20Web%20Dev-00C2FF?style=for-the-badge&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/Major-Sistem%20Informasi-FF6B9D?style=for-the-badge&labelColor=1a1a2e" />
-
+<!-- STATUS BAR -->
+<div align="center">
+  <img src="https://img.shields.io/badge/STATUS-BUILDING%20%26%20LEARNING-0f172a?style=for-the-badge&labelColor=1e293b&color=0ea5e9" />
+  <img src="https://img.shields.io/badge/FOCUS-UI%2FUX%20%26%20WEB%20DEV-0f172a?style=for-the-badge&labelColor=1e293b&color=6366f1" />
+  <img src="https://img.shields.io/badge/MAJOR-INFORMATION%20SYSTEMS-0f172a?style=for-the-badge&labelColor=1e293b&color=38bdf8" />
 </div>
 
 <br/>
 
-## About Me
+<!-- ABOUT ME -->
+### About Me
 
-<img align="right" src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="260" />
+I am an **Information Systems student** specializing in **UI/UX design** and **frontend web development**. I focus on turning complex ideas into clean, high-contrast, and functional digital interfaces—bridging the gap between thoughtful design in Figma and production-ready code.
 
-- I am an Information Systems student who enjoys turning ideas into usable, good-looking digital products.
-- Right now I am deepening my skills in **UI/UX Design**, focusing on user research, wireframing, and prototyping.
-- I am also learning **Web Development**, building interfaces and small applications from design to code.
-- I like clean layouts, thoughtful interactions, and interfaces that simply make sense to the people using them.
-- Always open to collaborating on design and web projects.
+- Currently exploring modern full-stack web architecture and interactive interfaces.
+- Focused on clean typography, scalable design systems, and responsive layouts.
+- Open to collaborating on web development, UI/UX design, and digital product projects.
 
-<br clear="right"/>
+---
 
-## Tech Stack & Tools
+<!-- TECH STACK -->
+### Tech Stack & Tools
 
-<div align="center">
-
-**Design**
-
-<img src="https://skillicons.dev/icons?i=figma,xd,ai,ps&theme=dark" />
-
-<br/><br/>
-
-**Development**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,git,github&theme=dark" />
-
-</div>
-
-<br/>
-
-## What I'm Focusing On
-
-<table align="center">
-<tr>
-<td align="center" width="33%">
-<img src="https://cdn-icons-png.flaticon.com/512/2920/2920244.png" width="60"/><br/>
-<b>UI/UX Design</b><br/>
-<sub>User research, wireframes, prototyping, design systems</sub>
-</td>
-<td align="center" width="33%">
-<img src="https://cdn-icons-png.flaticon.com/512/2721/2721620.png" width="60"/><br/>
-<b>Web Development</b><br/>
-<sub>Responsive layouts, front-end interfaces, clean code</sub>
-</td>
-<td align="center" width="33%">
-<img src="https://cdn-icons-png.flaticon.com/512/2942/2942789.png" width="60"/><br/>
-<b>Information Systems</b><br/>
-<sub>Business processes, data, and system thinking</sub>
-</td>
-</tr>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Design & Prototyping</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=figma,xd,ai,ps&theme=dark" alt="Design Tools" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>Frontend & Development</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind,laravel,php&theme=dark" alt="Dev Stack" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Backend, Database & Cloud</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=nodejs,mysql,supabase,docker,vercel,cloudflare&theme=dark" alt="Cloud Stack" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>Workflow & Environment</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" alt="Workflow" />
+    </td>
+  </tr>
 </table>
 
-<br/>
+---
 
-## GitHub Stats
+<!-- CORE FOCUS -->
+### What I Focus On
+
+<table width="100%">
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <h4>UI/UX Design</h4>
+      <p>User research, wireframing, interactive prototyping, and scalable design systems in Figma.</p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h4>Web Development</h4>
+      <p>Responsive interfaces, component-driven frontend architecture, and full-stack web apps.</p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h4>Information Systems</h4>
+      <p>Business process modeling, structured databases, and practical system architecture.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+<!-- FEATURED PROJECTS -->
+### Featured Projects
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/widadur26/portofolio">Portfolio Website</a></h4>
+      <p>Personal web showcase built with modern frontend tooling and deployed via Vercel at <code>widadur.web.id</code>.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/widadur26/asasunnajaah-HUB">Asasunnajaah Hub</a></h4>
+      <p>Web platform integrated with cPanel deployment, SEO optimization, and search engine indexing workflows.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+<!-- GITHUB ANALYTICS -->
+### GitHub Analytics
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=widadur26&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=widadur26&theme=tokyonight&hide_border=true" width="48%" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=widadur26&theme=tokyo-night&hide_border=true" width="97%" />
-
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=widadur26&show_icons=true&theme=transparent&hide_border=true&title_color=38bdf8&icon_color=818cf8&text_color=94a3b8&bg_color=00000000" alt="GitHub Stats" />
+  <img height="170" src="https://streak-stats.demolab.com?user=widadur26&theme=transparent&hide_border=true&ring=38bdf8&fire=818cf8&currStreakLabel=38bdf8&sideLabels=94a3b8&currStreakNum=f8fafc&sideNums=f8fafc&dates=64748b" alt="GitHub Streak" />
 </div>
 
-## Let's Connect
+<br/>
 
 <div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=widadur26&bg_color=0d1117&color=94a3b8&line=38bdf8&point=f8fafc&area=true&area_color=0284c7&hide_border=true" alt="Activity Graph" />
+</div>
 
-<a href="mailto:widadur26@gmail.com">
-<img src="https://img.shields.io/badge/Email-6C63FF?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/widadurrohman">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://www.facebook.com/widadur.rohman">
-<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
-</a>
-<a href="https://www.instagram.com/widdcaly_">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-<a href="https://www.tiktok.com/@widdcally">
-<img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
-</a>
+---
 
+<!-- CONNECT -->
+### Let's Connect
 
+<div align="left">
+  <a href="mailto:widadur26@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" />
+  </a>
+  <a href="https://widadur.web.id">
+    <img src="https://img.shields.io/badge/PORTFOLIO-0f172a?style=for-the-badge&logo=googlechrome&logoColor=818cf8" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/widadur26">
+    <img src="https://img.shields.io/badge/GITHUB-0f172a?style=for-the-badge&logo=github&logoColor=f8fafc" alt="GitHub" />
+  </a>
 </div>
 
 <br/>
 
+<!-- FOOTER BANNER -->
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:6C63FF&height=120&section=footer" width="100%" />
-</div>
-
-<div align="center">
-<sub>Thanks for stopping by — this profile is always a work in progress, just like me.</sub>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:1e293b,100:0f172a&height=100&section=footer" alt="Footer Banner"/>
 </div>
