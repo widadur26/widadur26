@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C2FF&height=240&section=header&text=Widadur%20Rohman&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Design%20it.%20Build%20it.%20Make%20it%20make%20sense.&descAlignY=58&descSize=20&animation=twinkling" width="100%" alt="Widadur Rohman" />
+<img src="./banner.svg" width="100%" alt="Widadur Rohman, UI/UX designer and web developer" />
 
 <a href="https://github.com/widadur26">
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00C2FF&center=true&vCenter=true&width=600&lines=Information+Systems+Student;UI%2FUX+Designer+in+the+making;Web+Developer+in+progress" alt="Information Systems student, UI/UX designer, web developer" />
@@ -32,6 +32,22 @@ const widadur = {
 
 I enjoy turning ideas into usable, good-looking digital products.
 
+## How I work
+
+From an idea to something people can use:
+
+```mermaid
+flowchart LR
+  A([User research]) --> B([Wireframe]) --> C([Prototype]) --> D([Code]) --> E([Feedback])
+  E -.-> A
+```
+
+## What I'm focusing on
+
+| 🎨 UI/UX Design | 💻 Web Development | 🧩 Information Systems |
+| :---: | :---: | :---: |
+| User research, wireframes,<br/>prototyping, design systems | Responsive layouts,<br/>front-end interfaces, clean code | Business processes,<br/>data, system thinking |
+
 ## Toolbox
 
 <div align="center">
@@ -46,13 +62,11 @@ I enjoy turning ideas into usable, good-looking digital products.
 
 ## Projects
 
-<div align="center">
-
-<a href="https://github.com/widadur26/kopi-luka-kesugihan"><img src="https://img.shields.io/badge/kopi--luka--kesugihan-TypeScript-3178C6?style=for-the-badge&labelColor=1a1a2e&logo=typescript&logoColor=white" alt="kopi-luka-kesugihan" /></a>
-<a href="https://github.com/widadur26/-portofolio-widadur"><img src="https://img.shields.io/badge/portofolio--widadur-JavaScript-F7DF1E?style=for-the-badge&labelColor=1a1a2e&logo=javascript" alt="portofolio-widadur" /></a>
-<a href="https://github.com/widadur26/belajar-git"><img src="https://img.shields.io/badge/belajar--git-Git-F05032?style=for-the-badge&labelColor=1a1a2e&logo=git" alt="belajar-git" /></a>
-
-</div>
+| Repository | Built with | Visit |
+| :--- | :---: | :---: |
+| **☕ Kopi Luka Kesugihan** | TypeScript | [Open repo](https://github.com/widadur26/kopi-luka-kesugihan) |
+| **🗂️ Portfolio** | JavaScript | [Open repo](https://github.com/widadur26/-portofolio-widadur) |
+| **🌱 Belajar Git** | Git | [Open repo](https://github.com/widadur26/belajar-git) |
 
 ## GitHub activity
 
@@ -71,6 +85,12 @@ I enjoy turning ideas into usable, good-looking digital products.
 </picture>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:6C63FF&height=120&section=footer" width="100%" alt="" />
+
+## Let's build something
+
+Open to collaborating on design and web projects. Reach me at [widadur26@gmail.com](mailto:widadur26@gmail.com).
+
+<img src="https://komarev.com/ghpvc/?username=widadur26&color=6C63FF&style=flat-square&label=Profile+views" alt="Profile views" />
 
 <sub>This profile is always a work in progress, just like me.</sub>
 
